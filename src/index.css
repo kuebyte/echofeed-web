@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* EchoFeed V2 现代极简社交风核心设计 Token */
+    --background: 0 0% 100%; /* 纯白主画布 #FFFFFF */
+    --foreground: 204 23% 8%; /* 深炭黑主文字 #0F1419 */
+
+    --card: 0 0% 100%; /* 纯白卡片 #FFFFFF */
+    --card-foreground: 204 23% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 204 23% 8%;
+
+    --primary: 221.2 83.2% 53.3%; /* 链接与互动蓝 #2563EB */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 20% 97.5%; /* 柔和浅灰模块底 #F7F8FA */
+    --secondary-foreground: 204 23% 8%;
+
+    --muted: 214 20% 96%; /* 极淡次级底 #F2F4F7 */
+    --muted-foreground: 206 15% 38%; /* 次文字 #536471 */
+
+    --accent: 214 100% 97%; /* 浅蓝强调底 #EFF6FF */
+    --accent-foreground: 221.2 83.2% 53.3%;
+
+    --destructive: 349.7 89.2% 60.2%; /* 点赞/红点珊瑚红 #F43F5E */
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 17% 94.5%; /* 极细分割线 #EFF1F3 */
+    --input: 210 14% 89%;
+    --ring: 221.2 83.2% 53.3%;
+
+    --radius: 14px;
+
+    /* 语义原色变量（供组件与自定义样式直接引用） */
+    --color-canvas: #ffffff;
+    --color-canvas-subtle: #fafafa;
+    --color-surface: #ffffff;
+    --color-surface-soft: #f7f8fa;
+    --color-stroke: #eff1f3;
+    --color-brand: #2563eb;
+    --color-coral: #f43f5e;
+    --color-amber: #f59e0b;
+    --color-emerald: #10b981;
+    --color-text-primary: #0f1419;
+    --color-text-body: #536471;
+    --color-text-meta: #8b98a5;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    font-family:
+      "PingFang SC",
+      "Noto Sans SC",
+      "Inter",
+      -apple-system,
+      BlinkMacSystemFont,
+      "Helvetica Neue",
+      sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: var(--color-canvas);
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-text-primary);
+    min-height: 100vh;
+  }
+}
+
+/* 隐藏横向筛选条滚动条，同时保留流畅触控滑动 */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
