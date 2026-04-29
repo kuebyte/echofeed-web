@@ -1,0 +1,3 @@
+# 允许 esbuild 执行原生二进制构建脚本（pnpm 11 语法）
+allowBuilds:
+  esbuild: true
