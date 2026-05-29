@@ -1,5 +1,6 @@
 # EchoFeed Web
 
+[![CI](https://github.com/kuebyte/echofeed-web/actions/workflows/ci.yml/badge.svg)](https://github.com/kuebyte/echofeed-web/actions/workflows/ci.yml)
 [![React](https://img.shields.io/badge/React-19.1-61DAFB.svg)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6.svg)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-6.2-646CFF.svg)](https://vite.dev/)
